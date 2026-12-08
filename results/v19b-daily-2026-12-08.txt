@@ -1,0 +1,18 @@
+v19b daily 2026-12-08, run 2026-12-08 16:11:55 KST, main 26a6edf
+   Building momentum @ file:///Users/dongchulkim/dev/quant/wt-v19b-daily
+      Built momentum @ file:///Users/dongchulkim/dev/quant/wt-v19b-daily
+Uninstalled 1 package in 1ms
+Installed 1 package in 1ms
+kis-minute-history: 069500 done {'skipped': 31, 'fetched': 1} 3s
+kis-minute-history: 1 symbols 2026-10-26~2026-12-08 {'skipped': 31, 'fetched': 1}
+collect_exit=0
+v19b ONLINE, 069500, forward 2026-10-26~2026-12-08 (record seeded by every development day)
+forward seed sha256 de14cf0a585caf0bf3d4475aff703cb94a8beedb3983a4c4148db94964e016ad
+cell          flat         n     acc            95% CI        p  day_t  brier    wtd     bp   bp_t    big
+ONLINE h5       1%     10335  50.04% [49.08%,51.01%]  4.7e-01   0.13 0.2557  0.001   0.01   0.06  49.5%
+* p < 0.0500 (Bonferroni over 1 cells); day_t treats each test day as one observation
+wtd: hits minus misses weighed by move size; bp: mean signed return per call before costs (bp_t by day); big: accuracy on the largest quarter of moves
+pattern review (report only, not the judgement): 10335 calls by 1464 patterns; 1 patterns with >= 30 calls hold 31
+  heterogeneity chi2 n/a p n/a (optimistic: overlapping outcomes); split half r n/a p n/a over 0 patterns; beyond 3 sd 0 (coin 0.0)
+{"cell": {"accuracy": 0.5004354136429608, "bonferroni_significant": false, "brier": 0.25565820923427696, "calibration": [[0.2, 24, 0.2511575114453168, 0.5416666666666666], [0.3, 547, 0.3677323898314698, 0.5319926873857403], [0.4, 4321, 0.4592075027549136, 0.475815783383476], [0.5, 5079, 0.5383288591869554, 0.4849379799173066], [0.6, 746, 0.6313032685570189, 0.4812332439678284], [0.7, 49, 0.7327671223171583, 0.4897959183673469]], "called": 10335, "ci95": [0.4907971842071175, 0.5100733195057936], "confidence": [{"accuracy": 0.5152797367183827, "band": "0.00-0.02", "n": 2127}, {"accuracy": 0.5102266445550028, "band": "0.02-0.05", "n": 3618}, {"accuracy": 0.49007444168734493, "band": "0.05-0.10", "n": 3224}, {"accuracy": 0.47584187408491946, "band": "0.10-0.50", "n": 1366}], "coverage": 0.9513946423639879, "day_t": 0.1281986245871138, "days": 32, "flat_share": 0.01119606772255598, "large_move_accuracy": 0.49458204334365324, "log_loss": 0.704878849559005, "magnitude_weighted": 0.0006021174256841405, "moving": 10863, "p_binomial": 0.468638755220966, "samples": 10986, "signed_return_bp": 0.01247597868724372, "signed_return_day_t": 0.05710825227792797}, "days": ["2026-10-26", "2026-12-08"], "forward_seed_sha256": "de14cf0a585caf0bf3d4475aff703cb94a8beedb3983a4c4148db94964e016ad", "pattern_review": {"beyond_3sd": 0, "beyond_3sd_expected": 0.002699796063260186, "calls": 10335, "calls_tested": 31, "extremes": [], "heterogeneity_chi2": null, "heterogeneity_p": null, "minimum": 30, "patterns_spoke": 1464, "patterns_tested": 1, "split_half_p": null, "split_half_patterns": 0, "split_half_r": null}, "seed_days": ["2025-10-27", "2026-06-30"], "seed_sha256": "de14cf0a585caf0bf3d4475aff703cb94a8beedb3983a4c4148db94964e016ad"}
+score_exit=0
