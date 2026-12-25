@@ -1,0 +1,23 @@
+v19b daily 2026-12-25, run 2026-12-25 16:22:08 KST, main 26a6edf
+   Building momentum @ file:///Users/dongchulkim/dev/quant/wt-v19b-daily
+      Built momentum @ file:///Users/dongchulkim/dev/quant/wt-v19b-daily
+Uninstalled 1 package in 1ms
+Installed 1 package in 2ms
+kis-minute-history: 069500 done {'skipped': 43, 'error': 1, 'empty': 1} 15s
+kis-minute-history: 1 symbols 2026-10-26~2026-12-25 {'skipped': 43, 'error': 1, 'empty': 1}
+collect_exit=1
+v19b ONLINE, 069500, forward 2026-10-26~2026-12-23 (record seeded by every development day)
+forward seed sha256 de14cf0a585caf0bf3d4475aff703cb94a8beedb3983a4c4148db94964e016ad
+cell          flat         n     acc            95% CI        p  day_t  brier    wtd     bp   bp_t    big
+ONLINE h5       1%     13888  49.97% [49.14%,50.80%]  5.3e-01  -0.03 0.2554  0.005   0.10   0.42  50.1%
+* p < 0.0500 (Bonferroni over 1 cells); day_t treats each test day as one observation
+wtd: hits minus misses weighed by move size; bp: mean signed return per call before costs (bp_t by day); big: accuracy on the largest quarter of moves
+pattern review (report only, not the judgement): 13888 calls by 1567 patterns; 10 patterns with >= 30 calls hold 329
+  heterogeneity chi2 2.4 p 0.984 (optimistic: overlapping outcomes); split half r -0.463 p 0.177 over 10 patterns; beyond 3 sd 0 (coin 0.0)
+  3:9,9,2: 35 calls, hit 60.0%, z +1.18, Bonferroni p 1
+  3:1,3,3: 34 calls, hit 58.8%, z +1.03, Bonferroni p 1
+  3:1,6,0: 32 calls, hit 56.2%, z +0.71, Bonferroni p 1
+  3:6,9,1: 33 calls, hit 54.5%, z +0.52, Bonferroni p 1
+  3:6,1,3: 33 calls, hit 54.5%, z +0.52, Bonferroni p 1
+{"cell": {"accuracy": 0.4997119815668203, "bonferroni_significant": false, "brier": 0.25538940287643713, "calibration": [[0.2, 33, 0.25282101619350983, 0.48484848484848486], [0.3, 721, 0.3677235225127386, 0.5228848821081831], [0.4, 5858, 0.4585404815864353, 0.4796858996244452], [0.5, 6815, 0.5380569929084577, 0.4812912692589875], [0.6, 982, 0.6313619794050526, 0.5020366598778004], [0.7, 71, 0.7304101496364347, 0.43661971830985913]], "called": 13888, "ci95": [0.49139737063158334, 0.5080267517972239], "confidence": [{"accuracy": 0.5088276836158192, "band": "0.00-0.02", "n": 2832}, {"accuracy": 0.510519801980198, "band": "0.02-0.05", "n": 4848}, {"accuracy": 0.48602590320381733, "band": "0.05-0.10", "n": 4401}, {"accuracy": 0.48976203652462647, "band": "0.10-0.50", "n": 1807}], "coverage": 0.9508421196768452, "day_t": -0.028375357644364527, "days": 43, "flat_share": 0.011839523712874637, "large_move_accuracy": 0.5005760368663594, "log_loss": 0.7043341603899919, "magnitude_weighted": 0.005209560432829455, "moving": 14606, "p_binomial": 0.530437441105589, "samples": 14781, "signed_return_bp": 0.0997305336250931, "signed_return_day_t": 0.4166070547578283}, "days": ["2026-10-26", "2026-12-23"], "forward_seed_sha256": "de14cf0a585caf0bf3d4475aff703cb94a8beedb3983a4c4148db94964e016ad", "pattern_review": {"beyond_3sd": 0.0, "beyond_3sd_expected": 0.02699796063260186, "calls": 13888, "calls_tested": 329, "extremes": [{"bonferroni_p": 1.0, "calls": 35, "hit_rate": 0.6, "pattern": "3:9,9,2", "z": 1.1832159566199232}, {"bonferroni_p": 1.0, "calls": 34, "hit_rate": 0.5882352941176471, "pattern": "3:1,3,3", "z": 1.028991510855053}, {"bonferroni_p": 1.0, "calls": 32, "hit_rate": 0.5625, "pattern": "3:1,6,0", "z": 0.7071067811865475}, {"bonferroni_p": 1.0, "calls": 33, "hit_rate": 0.5454545454545454, "pattern": "3:6,9,1", "z": 0.5222329678670935}, {"bonferroni_p": 1.0, "calls": 33, "hit_rate": 0.5454545454545454, "pattern": "3:6,1,3", "z": 0.5222329678670935}], "heterogeneity_chi2": 2.3592943716409525, "heterogeneity_p": 0.9844311905985582, "minimum": 30, "patterns_spoke": 1567, "patterns_tested": 10, "split_half_p": 0.17728262235889697, "split_half_patterns": 10, "split_half_r": -0.46349075210280544}, "seed_days": ["2025-10-27", "2026-06-30"], "seed_sha256": "de14cf0a585caf0bf3d4475aff703cb94a8beedb3983a4c4148db94964e016ad"}
+score_exit=0
