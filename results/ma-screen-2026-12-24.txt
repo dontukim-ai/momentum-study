@@ -1,0 +1,10 @@
+ma screen 2026-12-24, run 2026-12-25 13:30:05 KST, main 26a6edf
+   Building momentum @ file:///Users/dongchulkim/dev/quant/wt-ma-screen
+      Built momentum @ file:///Users/dongchulkim/dev/quant/wt-ma-screen
+Uninstalled 1 package in 1ms
+Installed 1 package in 1ms
+fsc-collect: stock 2026-12-24 page 1: HTTP 200, 145 bytes
+fsc-collect: 1 fetched, 0 skipped, 0 errors
+collect_exit=0
+not saved 2026-12-24: no quotes yet (holiday, or not yet published)
+screen skipped: no quotes for 2026-12-24
